@@ -102,8 +102,9 @@ calls, also expect:
   their caps; the body's `retry_at_epoch` says when it lifts. Fix the polling
   or retry loop rather than retrying harder.
 
-On a FREE key (100 requests/day) poll REST no faster than every 15 minutes; an
-always-on dashboard should run on BASIC or above.
+On a FREE key (100 requests/day) poll REST no faster than every 15 minutes.
+Live scores pushed to a site or app belong on ULTRA, which carries the
+WebSocket feed.
 
 ## Quotas
 
